@@ -1,0 +1,133 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed";
+    
+}
+
+.hero{
+   background-image:url(bg.jpg) ;
+   height: 800px;
+   background-position: center;
+   background-size: cover;
+}
+.header{
+    display: flex;
+    padding: 15px 150px;
+    justify-content: space-between;
+     align-items: center;
+     background: pink;
+}
+.logo img{
+    height: 60px;
+}
+.menu{
+    display: flex;
+    gap: 30px;
+}
+.menu a{
+    font-size: 20px;
+    text-decoration: none;
+    color: orchid;
+    font-weight: bold;
+}
+.btn{
+    padding: 10px 30px;
+    background: blanchedalmond;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hero-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 150px;
+}
+.content h1{
+    color: black;
+    line-height: 50px;
+    font-weight: bold;
+    
+}
+
+.content span{ 
+    color: aqua;
+}
+.content p{
+    color: black;
+    line-height: 30px;
+    font-weight: bold;
+
+}
+.img img{
+    height: 475px;
+}
+
+.main{
+    text-align: center;
+    line-height: 40px;
+}
+.main-content p{
+    font-size: 20px;
+    font-weight: bold;
+}
+    
+    .main {
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+
+    .card{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px;
+    
+        
+    }
+    .cat{
+        text-align: center;
+        border: 2px solid black;
+        border-radius: 40px;
+        padding: 10px;
+    }
+    
+    .bttn{
+        padding: 5px 10px;
+        background: rgb(235, 206, 235);
+        font-weight: bold;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    .cat *{
+        margin-bottom: 20px;
+    }
+
+ .cat i{
+    font-size: 100px;
+    color: rgb(172, 20, 45);
+ }
+.card-bottom{
+    display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 20px;
+}
+.dog{
+    text-align: center;
+        border: 2px solid black;
+        border-radius: 40px;
+        padding: 10px;
+}
+.dog *{
+    margin-bottom: 20px;
+}
+.dog i{
+    font-size: 100px;
+    color: rgb(172, 20, 45);
+}
